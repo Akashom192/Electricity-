@@ -1,0 +1,7 @@
+models/
+*.joblib
+*.pkl
+__pycache__/
+*.log
+*.aux
+.venv/

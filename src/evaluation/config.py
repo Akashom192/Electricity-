@@ -1,0 +1,1 @@
+config = {"threshold": 0.1}  # Just a sample config

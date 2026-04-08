@@ -1,0 +1,12 @@
+Model Evaluation Report - 2025-10-09 15:47:25
+Best Model: Random Forest
+
+Metrics:
+                          RMSE          MAE  MAPE        R²
+Baseline           2232.871891  1631.598576   inf -0.035207
+ARIMA              2446.498932  2108.186550   NaN -0.242767
+Prophet            2868.444156  2613.428195   inf -0.708411
+Linear Regression  1188.002800   742.292373   inf  0.706955
+Random Forest       230.581833    69.794875   inf  0.988960
+XGBoost             256.725092   106.711906   inf  0.986315
+LSTM               2300.982922  1024.887860   inf -0.099325

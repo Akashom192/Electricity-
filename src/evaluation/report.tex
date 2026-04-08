@@ -1,0 +1,41 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{a4paper, margin=1in}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{Model Performance Report}
+\fancyhead[R]{October 13, 2025}
+\fancyfoot[C]{\thepage}
+\begin{document}
+\title{Model Performance Report}
+\author{Your Name}
+\date{October 13, 2025}
+\maketitle
+\section{Introduction}
+The Random Forest model has been deployed successfully.
+\section{Performance Summary}
+Best Model: Random Forest. Key metrics are below.
+\begin{table}[h]
+\centering
+\begin{tabular}{lc}
+\toprule
+Metric & Value \\
+\midrule
+RMSE & 230.58\\
+MAE & 69.79\\
+R\textsuperscript{2} & 0.98896\\
+\bottomrule
+\end{tabular}
+\caption{Model Performance Metrics}
+\end{table}
+\section{Visualizations}
+\includegraphics[width=0.8\textwidth]{actual_vs_predicted.png}
+\end{document}
